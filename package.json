@@ -7,6 +7,8 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
+    "build": "node --check src/server.js && node --check src/app.js",
+    "test": "vitest run",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
@@ -27,6 +29,8 @@
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "prettier": "^3.10.3"
+    "prettier": "^3.10.3",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
   }
 }
