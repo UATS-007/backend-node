@@ -45,3 +45,10 @@ By default the server runs at [http://localhost:3000](http://localhost:3000).
 npm run format
 npm run format:check
 ```
+
+## Test and build
+
+```bash
+npm test
+npm run build
+```
